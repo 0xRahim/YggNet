@@ -1,0 +1,7 @@
+podman pod start searxng-pod
+
+podman pod stop searxng-pod
+
+podman restart searxng-engine
+
+
